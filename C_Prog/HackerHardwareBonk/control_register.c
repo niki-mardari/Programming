@@ -76,5 +76,5 @@ int main(){
 
     // Result should be 0b00000110
 
-    return 0;
+    return 0; 
 }
